@@ -1,0 +1,11 @@
+# Claude
+CLAUDE.md
+.claude/
+PLAN.md
+
+# data
+data/
+output/
+
+# Python
+__pycache__
